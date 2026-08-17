@@ -1,0 +1,1 @@
+ni adalah compilation of code yang masa awal awal buat semua tibai dalam satu main file

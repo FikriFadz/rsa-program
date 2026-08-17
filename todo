@@ -1,0 +1,41 @@
+======================================================================================
+Step done on migrating from Standard straightforward code into Struct Structured Code.
+======================================================================================
+
+1. First thing first, separate the long main file into three different files:
+    - main.c: Store main function code
+    - rsa.c: The implementation of the function
+    - rsa.h: Header file, the introduction of every function available on this project and another declaration
+
+2. Implement Struct in Header file
+    - typedef struct
+    - creating new function for struct
+
+3. Create function responsible for initializing and clearing Struct Public and Private key value, to prevent memory leaking after closing the program.
+
+4. Update main function variable declaration. Remove updated variable from the mpz_t initialization.
+
+5. Struct initialization in main function.
+
+6. Replacing all the coresponding variable (n, e, d) into PublicKey and PrivateKey Struct in rsa implementation file.
+
+7. Ensure all the Keygen implementation correct.
+
+8. Update main function parameter.
+
+9. Ensure all the parameter in Header file align with main and implementation file.
+
+
+====================
+Struct Logic Learned
+====================
+
+1. Struct syntax in Header file to group variable into one.
+
+2. * = Responsible as a Pointer that points to RSAPublicKey struct.
+
+3. -> = Operator to access specific variable inside the struct through pointer.
+
+4. & = Give the function permission to access value of the variable in the Struct.
+
+buat struct baru untuk plaintext, ciphertext
